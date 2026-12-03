@@ -92,3 +92,8 @@ This project is developed for educational and experimental purposes. Predicted p
 **Sneha Rathore**
 
 [GitHub Profile](https://github.com/Sneha-2371)
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
