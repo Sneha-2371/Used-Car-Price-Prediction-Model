@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+desktop.ini
+.env
+.vscode/
+.streamlit/secrets.toml
